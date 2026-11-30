@@ -1,10 +1,6 @@
 {
-  "pending": null,
-  "telegram_offset": 64485513,
-  "last_update_id": 64485512,
-  "last_proposed": "2026-11-29",
-  "queue": [
-    {
+  "pending": {
+    "recipe": {
       "title": "Aksamitne crème brûlée z prawdziwą wanilią",
       "hook": "Prosty deser jak z francuskiej restauracji: kremowe crème brûlée",
       "intro": "Ten klasyczny francuski deser zachwyca kontrastem kruchej, skarmelizowanej skorupki i gładkiego, waniliowego kremu. Przygotujesz go z zaledwie kilku podstawowych składników.",
@@ -39,6 +35,18 @@
       "image_prompt": "Realistic food photography of a single white ceramic ramekin with classic French crème brûlée on a neutral ceramic plate, featuring a perfectly caramelized golden-amber sugar crust, shot at a 45-degree angle in soft natural daylight, single dish, no cutlery, no background extras, no people, no text",
       "category": "deser lub wypiek"
     },
+    "image": "media/2026-11-30-1.jpg",
+    "status": "awaiting",
+    "version": 1,
+    "created": "2026-11-30T17:40:18.994183+00:00",
+    "image_note": "",
+    "card": "media/2026-11-30-1-skladniki.jpg",
+    "video": "media/2026-11-30-1-reel.mp4"
+  },
+  "telegram_offset": 64485513,
+  "last_update_id": 64485512,
+  "last_proposed": "2026-11-30",
+  "queue": [
     {
       "title": "Wilgotne ciasto cytrynowe z lukrem",
       "hook": "Prosty deser na niedzielę: wilgotne ciasto cytrynowe z maślanym aromatem",

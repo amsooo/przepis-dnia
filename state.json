@@ -202,6 +202,42 @@
       ],
       "image_prompt": "A single freshly baked cinnamon roll topped with creamy white cream cheese icing, served on a plain white ceramic plate. Professional food photography, 45-degree angle shot, soft natural morning light, crisp focus, no cutlery, no background props, no people, no text.",
       "category": "deser lub wypiek"
+    },
+    {
+      "title": "Chrupiąca ciabatta zapiekana z serem camembert, gruszką i orzechami włoskimi",
+      "hook": "Szybka kolacja w 15 minut: chrupiąca ciabatta z camembert i gruszką",
+      "intro": "Połączenie kremowego sera camembert, słodkiej gruszki i chrupiących orzechów to niezawodny patent na błyskawiczny ciepły posiłek. Idealnie sprawdzi się na leniwy wieczór, gdy szukasz czegoś pysznego bez spędzania godziny w kuchni.",
+      "time_min": 15,
+      "servings": 2,
+      "ingredients": [
+        "2 podłużne bułki ciabatta",
+        "120 g sera camembert",
+        "1 dojrzała gruszka",
+        "30 g orzechów włoskich",
+        "2 łyżki miodu",
+        "1 łyżka masła",
+        "4 gałązki świeżego rozmarynu",
+        "szczypta świeżo mielonego czarnego pieprzu"
+      ],
+      "steps": [
+        "Piekarnik rozgrzej do 200 stopni C z funkcją góra-dół (lub grill).",
+        "Ciabatty przekrój wzdłuż na pół i posmaruj miękkim masłem od wewnętrznej strony.",
+        "Gruszkę umyj, usuń gniazdo nasienne i pokrój w cienkie plasterki. Ser camembert pokrój w plastry o grubości około 0,5 cm.",
+        "Na pieczywie ułóż przemiennie plastry sera camembert i gruszki.",
+        "Orzechy włoskie posiekaj na mniejsze kawałki i posyp nimi wierzch kanapek razem ze świeżymi listkami rozmarynu.",
+        "Wstaw do rozgrzanego piekarnika na 8-10 minut, aż ser wyraźnie się rozpuści, a brzegi ciabatty staną się złociste i chrupiące.",
+        "Tuż przed podaniem polej gorące zapiekanki miodem i dopraw świeżo mielonym czarnym pieprzem."
+      ],
+      "tip": "Dojrzałą gruszkę możesz w sezonie zastąpić świeżymi figami, a miód – gęstym kremem balsamicznym.",
+      "hashtags": [
+        "#obiad",
+        "#kolacja",
+        "#szybkieprzepisy",
+        "#zapiekanki",
+        "#szybkakolacja"
+      ],
+      "image_prompt": "A 45-degree angle close-up food photography shot of a crispy baked ciabatta topped with melted camembert cheese, thin pear slices, walnuts, and fresh rosemary, drizzled with honey. Served on a rustic white ceramic plate, lit by soft natural sunlight, no cutlery, no side dishes, no text, no people.",
+      "category": "szybka przekąska lub kolacja"
     }
   ]
 }

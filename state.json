@@ -1,50 +1,7 @@
 {
-  "pending": {
-    "recipe": {
-      "title": "Aksamitne crème brûlée z prawdziwą wanilią",
-      "hook": "Prosty deser jak z francuskiej restauracji: kremowe crème brûlée",
-      "intro": "Ten klasyczny francuski deser zachwyca kontrastem kruchej, skarmelizowanej skorupki i gładkiego, waniliowego kremu. Przygotujesz go z zaledwie kilku podstawowych składników.",
-      "time_min": 60,
-      "servings": 4,
-      "ingredients": [
-        "500 ml śmietanki 36%",
-        "1 laska wanilii",
-        "5 żółtek z jajek wielkości L",
-        "60 g drobnego cukru",
-        "4 łyżki brązowego cukru trzcinowego",
-        "1 szczypta soli"
-      ],
-      "steps": [
-        "Piekarnik nagrzej do 120°C w trybie góra-dół bez termoobiegu. Przygotuj 4 płaskie kokilki ceramiczne oraz dużą, głęboką blachę do pieczenia.",
-        "Śmietankę wlej do rondelka. Laskę wanilii przekrój wzdłuż, wyskrob nożem ziarenka i dodaj je wraz z pustą laską do śmietanki. Podgrzewaj na małym ogniu prawie do wrzenia, po czym zdejmij z palnika i wyjmij pustą laskę.",
-        "W misce wymieszaj rózgą kuchenną żółtka z 60 g drobnego cukru oraz szczyptą soli tylko do połączenia składników, unikając mocnego napowietrzania masy.",
-        "Do żółtek wlewaj powoli ciepłą śmietankę, cały czas delikatnie mieszając trzepaczką.",
-        "Gotową masę przecedź przez gęste sitko, aby pozbyć się pęcherzyków powietrza, a następnie rozlej równomiernie do kokilek.",
-        "Kokilki ułóż na głębokiej blasze, a na dno blachy wlej gorącą wodę do połowy wysokości foremek.",
-        "Piecz w kąpieli wodnej przez 40-45 minut, aż brzegi kremu będą ścięte, a środek pozostanie lekko drżący.",
-        "Ostudź deser do temperatury pokojowej, po czym wstaw do lodówki na minimum 3 godziny do całkowitego schłodzenia.",
-        "Bezpośrednio przed podaniem posyp wierzch każdego deseru równą warstwą cukru trzcinowego (po 1 łyżce na porcję) i skarmelizuj palnikiem cukierniczym na chrupiącą skorupkę."
-      ],
-      "tip": "Jeśli nie masz palnika cukierniczego, wstaw schłodzone kokilki posypane cukrem pod mocno rozgrzany grill piekarnika na najwyższą półkę na około 2 minuty, pilnując, by karmel się nie przypalił.",
-      "hashtags": [
-        "#smaczne",
-        "#deser",
-        "#slodkosci",
-        "#cremebrulee"
-      ],
-      "image_prompt": "Realistic food photography of a single white ceramic ramekin with classic French crème brûlée on a neutral ceramic plate, featuring a perfectly caramelized golden-amber sugar crust, shot at a 45-degree angle in soft natural daylight, single dish, no cutlery, no background extras, no people, no text",
-      "category": "deser lub wypiek"
-    },
-    "image": "media/2026-11-30-1.jpg",
-    "status": "awaiting",
-    "version": 1,
-    "created": "2026-11-30T17:40:18.994183+00:00",
-    "image_note": "",
-    "card": "media/2026-11-30-1-skladniki.jpg",
-    "video": "media/2026-11-30-1-reel.mp4"
-  },
-  "telegram_offset": 64485513,
-  "last_update_id": 64485512,
+  "pending": null,
+  "telegram_offset": 64485514,
+  "last_update_id": 64485513,
   "last_proposed": "2026-12-02",
   "queue": [
     {

@@ -1,10 +1,6 @@
 {
-  "pending": null,
-  "telegram_offset": 64485514,
-  "last_update_id": 64485513,
-  "last_proposed": "2026-12-02",
-  "queue": [
-    {
+  "pending": {
+    "recipe": {
       "title": "Wilgotne ciasto cytrynowe z lukrem",
       "hook": "Prosty deser na niedzielę: wilgotne ciasto cytrynowe z maślanym aromatem",
       "intro": "To ciasto zachwyca intensywnym cytrynowym smakiem i idealnie wilgotną strukturą. Przygotujesz je bez użycia miksera w zaledwie kilkanaście minut.",
@@ -40,6 +36,18 @@
       "image_prompt": "A realistic food photograph of a slice of moist lemon loaf cake with smooth white lemon glaze on top, placed on a simple white ceramic plate. Soft natural day light, shot at a 45-degree angle. Single dish, no cutlery, no side decorations, no people, no text.",
       "category": "deser lub wypiek"
     },
+    "image": "media/2026-12-03-1.jpg",
+    "status": "awaiting",
+    "version": 1,
+    "created": "2026-12-03T05:50:01.333108+00:00",
+    "image_note": "",
+    "card": "media/2026-12-03-1-skladniki.jpg",
+    "video": "media/2026-12-03-1-reel.mp4"
+  },
+  "telegram_offset": 64485514,
+  "last_update_id": 64485513,
+  "last_proposed": "2026-12-03",
+  "queue": [
     {
       "title": "Kremowa polenta z podsmażanymi grzybami i tymiankiem",
       "hook": "Pomysł na szybki obiad: kremowa polenta z grzybami i tymiankiem",

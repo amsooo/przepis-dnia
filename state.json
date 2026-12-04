@@ -167,6 +167,45 @@
       ],
       "image_prompt": "A 45-degree angle close-up food photography shot of a crispy baked ciabatta topped with melted camembert cheese, thin pear slices, walnuts, and fresh rosemary, drizzled with honey. Served on a rustic white ceramic plate, lit by soft natural sunlight, no cutlery, no side dishes, no text, no people.",
       "category": "szybka przekąska lub kolacja"
+    },
+    {
+      "title": "Kremowy kurczak po toskańsku z suszonymi pomidorami",
+      "hook": "Szybki obiad w 30 minut: kremowy kurczak po toskańsku z suszonymi pomidorami",
+      "intro": "Soczyste piersi z kurczaka otulone aksamitnym sosem śmietankowym z dodatkiem suszonych pomidorów i świeżego szpinaku. To danie z jednej patelni, które smakuje jak z dobrej włoskiej trattorii.",
+      "time_min": 30,
+      "servings": 4,
+      "ingredients": [
+        "600 g filetu z piersi kurczaka",
+        "80 g suszonych pomidorów z zalewy",
+        "100 g świeżego szpinaku baby",
+        "200 ml śmietanki 30%",
+        "100 ml bulionu drobiowego lub warzywnego",
+        "3 ząbki czosnku",
+        "40 g drobno startego parmezanu",
+        "2 łyżki oleju z suszonych pomidorów",
+        "1 łyżka masła",
+        "1 łyżeczka suszonego oregano",
+        "0.5 łyżeczki soli",
+        "0.25 łyżeczki świeżo mielonego czarnego pieprzu"
+      ],
+      "steps": [
+        "Piersi z kurczaka przekrój wzdłuż na cieńsze filety, oprósz z obu stron solą, pieprzem oraz suszonym oregano.",
+        "Na dużej patelni rozgrzej olej z suszonych pomidorów wraz z masłem. Smaż mięso na średnim ogniu po 4-5 minut z każdej strony, aż ładnie się zezłoci, po czym zdejmij je na talerz.",
+        "Na tę samą patelnię wrzuć drobno posiekany czosnek oraz pokrojone w paski suszone pomidory. Smaż przez 1 minutę, uważając, aby czosnek się nie przypalił.",
+        "Wlej bulion oraz śmietankę, wymieszaj i doprowadź do lekkiego wrzenia na małym ogniu.",
+        "Dodaj świeży szpinak oraz starty parmezan. Mieszaj przez około 2 minuty, aż liście szpinaku zwiędną, a sos zgęstnieje.",
+        "Włóż usmażonego kurczaka z powrotem na patelnię, polej go sosem i podgrzewaj całość na małym ogniu jeszcze przez 2 minuty, aby smaki się połączyły."
+      ],
+      "tip": "Podawaj z ugotowanym makaronem tagliatelle, gnocchi lub chrupiącą bagietką do wycierania sosu.",
+      "hashtags": [
+        "#foodie",
+        "#obiad",
+        "#pomyslnaobiad",
+        "#kurczakpotoskansku",
+        "#obiadzkurczakiem"
+      ],
+      "image_prompt": "A realistic culinary photograph of creamy Tuscan chicken on a rustic ceramic plate, taken at a 45-degree angle in soft natural light. Tender golden chicken breast cutlets simmered in a rich cream sauce with vibrant wilted baby spinach, deep red sun-dried tomato strips, and grated parmesan cheese. One single dish on one plate, no cutlery, no side dishes, no hands, no people, no text.",
+      "category": "obiad z mięsem lub rybą"
     }
   ]
 }

@@ -1,10 +1,6 @@
 {
-  "pending": null,
-  "telegram_offset": 64485515,
-  "last_update_id": 64485514,
-  "last_proposed": "2026-12-03",
-  "queue": [
-    {
+  "pending": {
+    "recipe": {
       "title": "Kremowa polenta z podsmażanymi grzybami i tymiankiem",
       "hook": "Pomysł na szybki obiad: kremowa polenta z grzybami i tymiankiem",
       "intro": "To idealne, rozgrzewające danie jednogarnkowe, które przygotujesz w niecałe pół godziny. Połączenie aksamitnej kukurydzianej bazy ze zrumienionymi boczniakami i pieczarkami zachwyci każdego miłośnika grzybowych smaków.",
@@ -43,6 +39,18 @@
       "image_prompt": "A close-up 45-degree angle realistic food photography shot of a single deep dark ceramic plate filled with creamy yellow polenta topped with sautéed brown mushrooms and fresh green thyme leaves. Natural side lighting, focus on the texture of the dish, single plate centered, no cutlery, no background items, no people, no text.",
       "category": "danie wegetariańskie lub wegańskie"
     },
+    "image": "media/2026-12-04-1.jpg",
+    "status": "awaiting",
+    "version": 1,
+    "created": "2026-12-04T06:31:15.536229+00:00",
+    "image_note": "",
+    "card": "media/2026-12-04-1-skladniki.jpg",
+    "video": "media/2026-12-04-1-reel.mp4"
+  },
+  "telegram_offset": 64485515,
+  "last_update_id": 64485514,
+  "last_proposed": "2026-12-04",
+  "queue": [
     {
       "title": "Makaron z pistacjowym pesto i burratą",
       "hook": "Szybki obiad w 20 minut: kremowy makaron z pistacjowym pesto i burratą",

@@ -206,6 +206,47 @@
       ],
       "image_prompt": "A realistic culinary photograph of creamy Tuscan chicken on a rustic ceramic plate, taken at a 45-degree angle in soft natural light. Tender golden chicken breast cutlets simmered in a rich cream sauce with vibrant wilted baby spinach, deep red sun-dried tomato strips, and grated parmesan cheese. One single dish on one plate, no cutlery, no side dishes, no hands, no people, no text.",
       "category": "obiad z mięsem lub rybą"
+    },
+    {
+      "title": "Makaron alla vodka w kremowym sosie pomidorowym",
+      "hook": "Szybki obiad w 25 minut: kremowy makaron alla vodka z parmezanem",
+      "intro": "Klasyk, który zachwyca prostotą i aksamitną konsystencją. Połączenie skarmelizowanego koncentratu, śmietanki i odrobiny wódki daje głęboki, doskonale zbalansowany sos.",
+      "time_min": 25,
+      "servings": 3,
+      "ingredients": [
+        "300 g makaronu penne lub rigatoni",
+        "1 duża szalotka (ok. 50 g)",
+        "2 ząbki czosnku",
+        "2 łyżki oliwy z oliwek (20 ml)",
+        "30 g masła",
+        "70 g koncentratu pomidorowego",
+        "50 ml czystej wódki",
+        "150 ml śmietanki 30%",
+        "40 g drobno tartego parmezanu",
+        "1/4 łyżeczki płatków chili",
+        "1/2 łyżeczki soli",
+        "kilka listków świeżej bazylii do podania"
+      ],
+      "steps": [
+        "Wstaw duży garnek z dobrze osoloną wodą na makaron.",
+        "Drobno posiekaj szalotkę i czosnek. Na głębokiej patelni rozgrzej oliwę z masłem, dodaj szalotkę i smaż na małym ogniu przez 3 minuty, aż się zeszkli.",
+        "Dodaj czosnek oraz płatki chili i smaż jeszcze przez 1 minutę, uważając, aby czosnek nie zbrązowiał.",
+        "Na patelnię dodaj koncentrat pomidorowy. Podsmażaj go, stale mieszając, przez około 3 minuty, aż ściemnieje i lekko się skarmelizuje.",
+        "Wlej wódkę i gotuj sos na średnim ogniu przez 2 minuty, aż alkohol całkowicie odparuje.",
+        "W międzyczasie wrzuć makaron do wrzątku i gotuj al dente, czyli około 2 minuty krócej niż czas podany na opakowaniu. Przed odcedzeniem zachowaj pół szklanki wody z gotowania.",
+        "Zmniejsz ogień pod patelnią do minimum, wlej śmietankę i wymieszaj energicznie z bazą pomidorową, aż powstanie gładki, kremowy sos o pomarańczowej barwie. Dopraw solą.",
+        "Przełóż gorący makaron bezpośrednio do sosu, dodaj starty parmezan oraz 4 łyżki odlanej wody z makaronu. Mieszaj energicznie przez minutę, aż sos połączy się z makaronem i zyska lśniącą konsystencję.",
+        "Wyłóż na talerze, posyp listkami świeżej bazylii i odrobiną dodatkowego parmezanu."
+      ],
+      "tip": "Wódka uwalnia ukryte nuty smakowe z pomidorów i stabilizuje połączenie śmietanki z kwasem – alkohol całkowicie odparowuje, pozostawiając jedynie głęboki smak.",
+      "hashtags": [
+        "#kuchniapolska",
+        "#makaron",
+        "#pomyslnaobiad",
+        "#penneallavodka"
+      ],
+      "image_prompt": "A shallow ceramic bowl filled with penne alla vodka coated in a rich, glossy orange-pink creamy tomato sauce, garnished with finely grated parmesan and small fresh basil leaves, 45-degree angle shot, soft natural daylight, realistic food photography, no cutlery, no background items, no people",
+      "category": "makaron, ryż lub kasza"
     }
   ]
 }
